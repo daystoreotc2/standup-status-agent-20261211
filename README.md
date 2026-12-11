@@ -1,8 +1,8 @@
-# Standup Status: The AI Agent One-Liner
+# standup-status-agent-20261211
 
-![make.fun](https://img.shields.io/badge/make.fun-u--toan--dinh--standup--status--the--ai--agent--one--liner--8e09f415-blue)
-![repo](https://img.shields.io/badge/repo-standup--status--agent--20261211-green)
-![runtime](https://img.shields.io/badge/node-22%20stdlib-brightgreen)
+[![make.fun · u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
+[![rank](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/daystoreotc2/standup-status-agent-20261211/rank.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
+[![reward](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/daystoreotc2/standup-status-agent-20261211/reward.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
 
 Entry for the make.fun bounty
 [u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
